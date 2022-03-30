@@ -65,6 +65,7 @@ Commands can have variables that determine how/where they can be used. These are
 |slashCategory|String|Optional|The sub-command used for grouping similar commands together through slash-commands.|
 |argDescriptions|Object|Optional|Used for finer control over slash command objects. This needs it's own page.|
 |contextMenu|Object|Optional|Used to create context menu interactions. This also needs it's own page.|
+|nestedDir|String|Optional|Specifies a directory to load sub-commands from. See the sub-commands section.|
 
 # Functions
 Functions can also be used to add or override behaviour. For object commands, these each have `bot` as the last parameter.
@@ -74,3 +75,6 @@ Functions can also be used to add or override behaviour. For object commands, th
 |handleError|function(context)|Optional|When when the command parser receives invalid input. Overrides the Default error handler.|
 |middleware|function(context)|Optional|Runs immediately before the command and any sub commands. Expects a boolean return value, false will halt execution.|
 |run|function(context)|Optional|Ran when the command is executed or for sub-commands runs when the sub-command is not entered or is invalid. If run is not specified the nested command help function is ran.|
+
+# Sub-commands
+Sub-commands are commands which exist under another command, for example !settings set. These commands are loaded from a sub-directory of commands specified by the `nestedDir` property, and have an identical structure to top-level commands.
