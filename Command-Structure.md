@@ -65,7 +65,7 @@ Commands can have variables that determine how/where they can be used. These are
 |slashCategory|String|Optional|The sub-command used for grouping similar commands together through slash-commands.|
 |argDescriptions|Object|Optional|Used for finer control over slash command objects. This needs it's own page.|
 |contextMenu|Object|Optional|Used to create context menu interactions. This also needs it's own page.|
-|nestedDir|String|Optional|Specifies a directory to load sub-commands from. See the sub-commands section.|
+|nestedDir|String|Optional|Specifies a directory to load sub-commands from. See [the sub-commands section.](#sub-commands).|
 
 # Functions
 Functions can also be used to add or override behaviour. For object commands, these each have `bot` as the last parameter.
